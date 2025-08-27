@@ -207,7 +207,7 @@ export default function Home() {
           {[
             { k: "+98%", v: "ความพึงพอใจ" },
             { k: "~300ms", v: "First Interaction" },
-            { k: "0 deps", v: "นอกเหนือจาก Tailwind" },
+            { k: "2 deps", v: "นอกเหนือจาก Tailwind" },
           ].map((s) => (
             <div key={s.v} className="text-center sm:text-left">
               <div className="text-3xl font-semibold tracking-tight">{s.k}</div>
